@@ -1,0 +1,12 @@
+2026-03-11 15:40:32,213 - INFO - Book added: python
+2026-03-11 15:40:44,479 - INFO - Book added: java
+2026-03-11 15:41:16,807 - INFO - Book added: akhil
+2026-03-11 15:41:35,667 - INFO - Book removed: 27
+2026-03-11 15:41:48,892 - INFO - Book issued: java
+2026-03-11 15:42:03,001 - INFO - Book returned: java
+2026-03-12 11:34:52,628 - INFO - Book added: python
+2026-03-12 11:35:06,875 - INFO - Book added: java
+2026-03-12 11:37:55,265 - INFO - Book added: javascript
+2026-03-12 11:57:54,269 - INFO - Book added: 5
+2026-03-12 11:58:19,638 - INFO - Book removed: 30
+2026-03-12 11:58:33,070 - INFO - Book removed: 4
