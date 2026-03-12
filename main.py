@@ -3,7 +3,7 @@ from library.logger_config import setup_logger
 
 
 def display_menu():
-    print("\n===== Library Management System =====")
+    print("\n===== Library Management System ===================================")
     print("1. Add Book")
     print("2. Remove Book")
     print("3. Issue Book")
