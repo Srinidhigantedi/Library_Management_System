@@ -22,5 +22,17 @@
         "title": "javascript",
         "author": "srinivas",
         "available": true
+    },
+    {
+        "book_id": 27,
+        "title": "python",
+        "author": "srinidhi",
+        "available": true
+    },
+    {
+        "book_id": 78,
+        "title": "java",
+        "author": "sneha",
+        "available": true
     }
 ]
